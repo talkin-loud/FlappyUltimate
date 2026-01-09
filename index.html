@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Gemini Flappy Bird Pro</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- UI Layer -->
+    <div id="ui-layer">
+
+      <!-- Selection Screen -->
+      <div id="selection-screen" class="screen active">
+        <h1 class="title">FLAPPY <span class="pro">ULTIMATE</span></h1>
+        <div class="card glass">
+          <h2>Select Player</h2>
+          <div class="bird-selector">
+            <button id="prev-bird" class="nav-btn">&lt;</button>
+            <div id="bird-preview"></div>
+            <button id="next-bird" class="nav-btn">&gt;</button>
+          </div>
+          <p id="bird-name">Classic Yellow</p>
+          <button id="start-btn" class="primary-btn pulse">START GAME</button>
+        </div>
+      </div>
+
+      <!-- HUD -->
+      <div id="hud" class="hidden">
+        <div class="score-container glass-sm">
+          <span id="score-display">0</span>
+        </div>
+      </div>
+
+      <!-- Game Over Screen -->
+      <div id="game-over-screen" class="screen hidden">
+        <div class="card glass active-anim">
+          <h2>GAME OVER</h2>
+          <div class="score-board">
+            <div class="score-item">
+              <span class="label">Score</span>
+              <span id="final-score" class="value">0</span>
+            </div>
+            <div class="score-item">
+              <span class="label">Best</span>
+              <span id="best-score" class="value">0</span>
+            </div>
+          </div>
+          <button id="restart-btn" class="primary-btn">PLAY AGAIN</button>
+          <button id="menu-btn" class="secondary-btn">MENU</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+
+</html>
